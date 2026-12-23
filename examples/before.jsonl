@@ -1,0 +1,6 @@
+{"id":"c01","suite":"familiar","passed":true}
+{"id":"c02","suite":"familiar","passed":true}
+{"id":"c03","suite":"familiar","passed":false}
+{"id":"c04","suite":"transfer","passed":true}
+{"id":"c05","suite":"transfer","passed":false}
+{"id":"c06","suite":"transfer","passed":false}
